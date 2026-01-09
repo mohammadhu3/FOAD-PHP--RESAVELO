@@ -1,0 +1,144 @@
+/* Global Admin Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.8em;
+}
+
+/* Admin Dashboard */
+.dashboard {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+}
+
+.dashboard p {
+    font-size: 1.2em;
+}
+
+.dashboard a {
+    text-decoration: none;
+    color: white;
+    background-color: #3e8e41;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.dashboard a:hover {
+    background-color: #45a049;
+}
+
+/* Bike List (Admin Panel) */
+ul.bike-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px;
+}
+
+ul.bike-list li {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul.bike-list li img {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+ul.bike-list li h2 {
+    font-size: 1.5em;
+}
+
+ul.bike-list li a {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+ul.bike-list li a:hover {
+    background-color: #45a049;
+}
+
+ul.bike-list li a.delete {
+    background-color: #f44336;
+}
+
+ul.bike-list li a.delete:hover {
+    background-color: #e53935;
+}
+
+/* Reservation Management */
+ul.reservation-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px;
+}
+
+ul.reservation-list li {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul.reservation-list li p {
+    margin: 5px 0;
+    font-size: 1.2em;
+}
+
+ul.reservation-list li a {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+ul.reservation-list li a:hover {
+    background-color: #45a049;
+}
+
+ul.reservation-list li a.cancel {
+    background-color: #f44336;
+}
+
+ul.reservation-list li a.cancel:hover {
+    background-color: #e53935;
+}
+
+ul.reservation-list li a.reject {
+    background-color: #ffa000;
+}
+
+ul.reservation-list li a.reject:hover {
+    background-color: #ff8f00;
+}
